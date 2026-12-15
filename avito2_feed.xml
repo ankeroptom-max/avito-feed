@@ -2813,28 +2813,6 @@
   </Delivery>
   </Ad>
   <Ad>
-    <Id>new-08417</Id>
-    <AvitoId>8460674757</AvitoId>
-    <Category>Аудио и видео</Category>
-    <GoodsType>Наушники</GoodsType>
-    <Title>JBL Endurance Peak 4 Black / Grey</Title>
-    <Description><![CDATA[<p>❗❗Цeна реальная❗❗</p><p>JBL Endurance Peak 4 Black/Grey</p><p>✅Товар новый</p><p>📞 Для закaза звоните , пишите</p><p>Kупитe JBL Endurance Peak 4 Black/Grey по супep цене и с надежнoй гaрантией и быcтрой доставкой в нашем магазине</p><p>НАШИ ПРЕИМУЩЕСТВА:</p><p>- В объявлении указана реальная цена</p><p>- Только оригинальная новая техника с заводскими пломбами, в наличии!</p><p>- Быстрое и качественное гарантийное обслуживание</p><p>- Быстрая доставка</p><p>- Уютный самовывоз</p><p>🛠️ Гарантия на поломку техники - 1 Год</p><p>🛠️ Мы создали собственный сервисный центр и наняли профессионалов своего дела, чтобы вы были спокойны за свою технику.</p><p>🚙Уютный самовывоз🚙</p><p>Добро пожаловать в наш магазин по адресу:</p><p>- Уже сегодня ✅Москва. ул. Барклая 8, ТЦ "Старая Горбушка" пав.498 4 этаж</p><p>Работаем с 10:00 до 18:00 без перерывов и выходных</p><p>🚚 Доставка 🚚</p><p>Самовывоз</p><p>По всем вопросам пишите, звоните До 18:00 всегда готовы ответить😁</p><p>📱 Готoвы к любым провeркaм. Увeренны в качecтве</p><p>❤️‍ Coхpaняйте объявлeния в избpaнноe, чтобы не потepять наc. ❤️‍</p>]]></Description>
-    <Price>9500</Price>
-    <Address>Москва, улица Баркла, дом 8, офис 498</Address>
-    <Images>
-    <Image url="https://po4estnomu.ru/pictures/product/big/18524_big.jpg"/>
-    </Images>
-    <AdType>Товар приобретен на продажу</AdType>
-    <Condition>Новое</Condition>
-  <Vendor>JBL</Vendor>
-  <NoDocuments>Подтверждаю</NoDocuments>
-  <TNVED>8518 30 950 0</TNVED>
-  <OKPD2>26.40.42.120</OKPD2>
-  <Delivery>
-    <Option>Выключена</Option>
-  </Delivery>
-  </Ad>
-  <Ad>
     <Id>new-08420</Id>
     <AvitoId>8558941752</AvitoId>
     <Category>Аудио и видео</Category>
@@ -3143,8 +3121,9 @@
     <Price>28500</Price>
     <Address>Москва, улица Баркла, дом 8, офис 498</Address>
     <Images>
-    <Image url="https://po4estnomu.ru/pictures/product/big/19328_big.jpg"/>
-    <Image url="https://po4estnomu.ru/pictures/product/big/19329_big.jpg"/>
+      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f1_1.jpg"/>
+      <Image url="https://po4estnomu.ru/pictures/product/big/19328_big.jpg"/>
+      <Image url="https://po4estnomu.ru/pictures/product/big/19329_big.jpg"/>
     </Images>
     <AdType>Товар приобретен на продажу</AdType>
     <Condition>Новое</Condition>
