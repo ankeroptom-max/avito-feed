@@ -1135,6 +1135,8 @@
     <Price>23000</Price>
     <Address>Москва, улица Баркла, дом 8, офис 498</Address>
     <Images>
+      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f43_1.jpg"/>
+      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f43_2.jpg"/>
       <Image url="https://80.img.avito.st/image/1/1.RJNYura46HpuEyp_XJcRj1Ua6nzmG2pyLh7qeOgT4HDu.LP-NfW5Lyp1KtwSgcPf5kC5dfCrZzPdi5ooVeywP9R8"/>
       <Image url="https://b00.img.avito.st/image/1/1.TmbsmLa44o_aMSCK_KVDeuE44IlSOWCHmjzgjVwx6oVa.P5rQh_SH7ilbJAYF0QvsEhVXviZkfEwP1nybJC3Ttm4?cqp=2.t1HIWs49Zlua0bThgVnHIpZuebLj66sfMbxQTVJ8d_0j8T1a6TujNC2Ztf15ZpTDGKmKvo-IgyzBmmY5Vg0="/>
       <Image url="https://30.img.avito.st/image/1/1.C6zAu7a4p0X2EmVA2udqs80bpUN-GiVNth-lR3ASr092.R3HCwlSATpCHaMfAtyErMm0yY4GjEsrP6tU2P2FoGXM?cqp=2.t1HIWs49Zlua0bThgVnHIpZuebLj66sfMbxQTVJ8d_0j8T1a6TujNC2Ztf15ZpTDGKmKvo-IgyzBmmY5Vg0="/>
@@ -1157,6 +1159,8 @@
     <Price>23000</Price>
     <Address>Москва, улица Баркла, дом 8, офис 498</Address>
     <Images>
+      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f43_1.jpg"/>
+      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f43_2.jpg"/>
       <Image url="https://30.img.avito.st/image/1/1.lj3rRLa4OtTd7fjRy2bDZP3kONJV5bjcneA41lvtMt5d.loo6IrZlZwCS890bsdsyIL-grBSnxTVa7_mYzZQik6E?cqp=2.t1HIWs49Zlua0bThgVnHIpZuebLj66sfMbxQTVJ8d_0j8T1a6TujNC2Ztf15ZpTDGKmKvo-IgyzBmmY5Vg0="/>
       <Image url="https://b00.img.avito.st/image/1/1.6BJAbba4RPt2xIb-HFbWS1bNRv3-zMbzNslG-fDETPH2.rrZJckuKtC5SlMzgVHdgFcv3tWZzAh6jGWxt8DN7Dyg?cqp=2.t1HIWs49Zlua0bThgVnHIpZuebLj66sfMbxQTVJ8d_0j8T1a6TujNC2Ztf15ZpTDGKmKvo-IgyzBmmY5Vg0="/>
     </Images>
@@ -2906,7 +2910,9 @@
     <Price>13000</Price>
     <Address>Москва, улица Баркла, дом 8, офис 498</Address>
     <Images>
-    <Image url="https://po4estnomu.ru/pictures/product/big/19783_big.jpg"/>
+      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f42_1.jpg"/>
+      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f42_2.jpg"/>
+      <Image url="https://po4estnomu.ru/pictures/product/big/19783_big.jpg"/>
     </Images>
     <AdType>Товар приобретен на продажу</AdType>
     <Condition>Новое</Condition>
