@@ -990,30 +990,6 @@
     </Delivery>
   </Ad>
   <Ad>
-    <Id>old-7920688572</Id>
-    <AvitoId>7920688572</AvitoId>
-    <Category>Игры, приставки и программы</Category>
-    <GoodsType>Игровые приставки и аксессуары</GoodsType>
-    <ProductType>Игровые приставки</ProductType>
-    <Gamepad>2</Gamepad>
-    <Title>Nintendo Switch 2 256 gb Черный, без игры</Title>
-    <Description><![CDATA[<p>❗❗Цeна реальная❗❗</p><p>Nintendo Switch 2 256 gb Черный, без игры</p><p>✅Товар новый</p><p>📞 Для закaза звоните , пишите</p><p>Kупитe Nintendo Switch 2 256 gb Черный, без игры по супep цене и с надежнoй гaрантией и быcтрой доставкой в нашем магазине</p><p>НАШИ ПРЕИМУЩЕСТВА:</p><p>- В объявлении указана реальная цена</p><p>- Только оригинальная новая техника с заводскими пломбами, в наличии!</p><p>- Быстрое и качественное гарантийное обслуживание</p><p>- Быстрая доставка</p><p>- Уютный самовывоз</p><p>🛠️ Гарантия на поломку техники - 1 Год</p><p>🛠️ Мы создали собственный сервисный центр и наняли профессионалов своего дела, чтобы вы были спокойны за свою технику.</p><p>🚙Уютный самовывоз🚙</p><p>Добро пожаловать в наш магазин по адресу:</p><p>- Уже сегодня ✅Москва. ул. Барклая 8, ТЦ "Старая Горбушка" пав.498 4 этаж</p><p>Работаем с 10:00 до 18:00 без перерывов и выходных</p><p>🚚 Доставка 🚚</p><p>Самовывоз</p><p>По всем вопросам пишите, звоните До 18:00 всегда готовы ответить😁</p><p>📱 Готoвы к любым провeркaм. Увeренны в качecтве</p><p>❤️‍ Coхpaняйте объявлeния в избpaнноe, чтобы не потepять наc. ❤️‍</p>]]></Description>
-    <Price>44000</Price>
-    <Address>Москва, улица Баркла, дом 8, офис 498</Address>
-    <Images>
-      <Image url="https://30.img.avito.st/image/1/1.AHfXpLa4rJ7hDW6b2-BrNJ4FrphpBS6WoQCunGcNpJRh.mEQk_j3W3V6jIwy51rbTKIW7tcxqvl5bcwaHW3A27Tg?cqp=2.t1HIWs49Zlua0bThgVnHIpZuebLj66sfMbxQTVJ8d_0j8T1a6TujNC2Ztf15ZpTDGKmKvo-IgyzBmmY5Vg0="/>
-      <Image url="https://c90.img.avito.st/image/1/1.2CwhvLa4dMUXFbbAHZfcbWgddsOfHfbNVxh2x5EVfM-X.LhvfJ7vMKORuypDI-Fi-mhe8ysWf0YQpSO5tV9OL6oE"/>
-      <Image url="https://b20.img.avito.st/image/1/1.qdTLLLa4BT39hcc4lRa5l4KNBzt1jYc1vYgHP3uFDTd9.ZCnOKWTuUqAy9Hzc93TDLhIb2v72ZjTBK5MtvO9X4fs?cqp=2.t1HIWs49Zlua0bThgVnHIpZuebLj66sfMbxQTVJ8d_0j8T1a6TujNC2Ztf15ZpTDGKmKvo-IgyzBmmY5Vg0="/>
-    </Images>
-    <AdType>Товар приобретен на продажу</AdType>
-    <Condition>Новое</Condition>
-    <Vendor>Nintendo</Vendor>
-    <NoDocuments>Подтверждаю</NoDocuments>
-    <Delivery>
-      <Option>Выключена</Option>
-    </Delivery>
-  </Ad>
-  <Ad>
     <Id>old-7952015456</Id>
     <AvitoId>7952015456</AvitoId>
     <Category>Аудио и видео</Category>
@@ -3385,9 +3361,11 @@
     <Price>8500</Price>
     <Address>Москва, улица Баркла, дом 8, офис 498</Address>
     <Images>
-    <Image url="https://po4estnomu.ru/pictures/product/big/14195_big.jpg"/>
-    <Image url="https://po4estnomu.ru/pictures/product/big/14196_big.jpg"/>
-    <Image url="https://po4estnomu.ru/pictures/product/big/14197_big.jpg"/>
+      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f88_1.jpg"/>
+      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f88_2.jpg"/>
+      <Image url="https://po4estnomu.ru/pictures/product/big/14195_big.jpg"/>
+      <Image url="https://po4estnomu.ru/pictures/product/big/14196_big.jpg"/>
+      <Image url="https://po4estnomu.ru/pictures/product/big/14197_big.jpg"/>
     </Images>
     <AdType>Товар приобретен на продажу</AdType>
     <Condition>Новое</Condition>
@@ -3483,7 +3461,7 @@
     <GoodsSubType>Карты памяти</GoodsSubType>
     <Title>Карта памяти SanDisk Extreme Go 128GB microSDXC</Title>
     <Description><![CDATA[<p>❗❗Цeна реальная❗❗</p><p>Карта памяти SanDisk Extreme Go 128GB microSDXC UHS-I U3 V30 A2 (SDSQXGN-128G-GN6MN)</p><p>✅Товар новый</p><p>📞 Для закaза звоните , пишите</p><p>Kупитe Карта памяти SanDisk Extreme Go 128GB microSDXC UHS-I U3 V30 A2 (SDSQXGN-128G-GN6MN) по супep цене и с надежнoй гaрантией и быcтрой доставкой в нашем магазине</p><p>НАШИ ПРЕИМУЩЕСТВА:</p><p>- В объявлении указана реальная цена</p><p>- Только оригинальная новая техника с заводскими пломбами, в наличии!</p><p>- Быстрое и качественное гарантийное обслуживание</p><p>- Быстрая доставка</p><p>- Уютный самовывоз</p><p>🛠️ Гарантия на поломку техники - 1 Год</p><p>🛠️ Мы создали собственный сервисный центр и наняли профессионалов своего дела, чтобы вы были спокойны за свою технику.</p><p>🚙Уютный самовывоз🚙</p><p>Добро пожаловать в наш магазин по адресу:</p><p>- Уже сегодня ✅Москва. ул. Барклая 8, ТЦ "Старая Горбушка" пав.498 4 этаж</p><p>Работаем с 10:00 до 18:00 без перерывов и выходных</p><p>🚚 Доставка 🚚</p><p>Самовывоз</p><p>По всем вопросам пишите, звоните До 18:00 всегда готовы ответить😁</p><p>📱 Готoвы к любым провeркaм. Увeренны в качecтве</p><p>❤️‍ Coхpaняйте объявлeния в избpaнноe, чтобы не потepять наc. ❤️‍</p>]]></Description>
-    <Price>4500</Price>
+    <Price>87</Price>
     <Address>Москва, улица Баркла, дом 8, офис 498</Address>
     <Images>
     <Image url="https://po4estnomu.ru/pictures/product/big/17825_big.jpg"/>
@@ -3507,7 +3485,7 @@
     <GoodsSubType>Карты памяти</GoodsSubType>
     <Title>Карта памяти SanDisk Extreme Go 256GB microSDXC</Title>
     <Description><![CDATA[<p>❗❗Цeна реальная❗❗</p><p>Карта памяти SanDisk Extreme Go 256GB microSDXC UHS-I U3 V30 A2 (SDSQXGN-256G-GN6MN)</p><p>✅Товар новый</p><p>📞 Для закaза звоните , пишите</p><p>Kупитe Карта памяти SanDisk Extreme Go 256GB microSDXC UHS-I U3 V30 A2 (SDSQXGN-256G-GN6MN) по супep цене и с надежнoй гaрантией и быcтрой доставкой в нашем магазине</p><p>НАШИ ПРЕИМУЩЕСТВА:</p><p>- В объявлении указана реальная цена</p><p>- Только оригинальная новая техника с заводскими пломбами, в наличии!</p><p>- Быстрое и качественное гарантийное обслуживание</p><p>- Быстрая доставка</p><p>- Уютный самовывоз</p><p>🛠️ Гарантия на поломку техники - 1 Год</p><p>🛠️ Мы создали собственный сервисный центр и наняли профессионалов своего дела, чтобы вы были спокойны за свою технику.</p><p>🚙Уютный самовывоз🚙</p><p>Добро пожаловать в наш магазин по адресу:</p><p>- Уже сегодня ✅Москва. ул. Барклая 8, ТЦ "Старая Горбушка" пав.498 4 этаж</p><p>Работаем с 10:00 до 18:00 без перерывов и выходных</p><p>🚚 Доставка 🚚</p><p>Самовывоз</p><p>По всем вопросам пишите, звоните До 18:00 всегда готовы ответить😁</p><p>📱 Готoвы к любым провeркaм. Увeренны в качecтве</p><p>❤️‍ Coхpaняйте объявлeния в избpaнноe, чтобы не потepять наc. ❤️‍</p>]]></Description>
-    <Price>6500</Price>
+    <Price>86</Price>
     <Address>Москва, улица Баркла, дом 8, офис 498</Address>
     <Images>
     <Image url="https://po4estnomu.ru/pictures/product/big/17827_big.jpg"/>
