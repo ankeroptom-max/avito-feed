@@ -1691,6 +1691,8 @@
     <Price>4500</Price>
     <Address>Москва, улица Барклая, дом 8, офис 498</Address>
     <Images>
+      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f123_1.jpg"/>
+      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f123_2.jpg"/>
       <Image url="https://c80.img.avito.st/image/1/1.jxY5Z7a4I_8PzuH6Ky2eFU_HIfmHxqH3T8Mh_YnOK_WP.XnmDSe5lGF3gXVHzkkGs-H-PMfGIn5AS06-1a-M9lPE"/>
       <Image url="https://90.img.avito.st/image/1/1.CfAM27a4pRk6cmccEs9JowB7px-yeicRen-nG7xyrRO6.-CyfQVB81ipnGVjhu4BblO_EBJda5pRKOH0DTbI7ZO8"/>
       <Image url="https://b20.img.avito.st/image/1/1.RDw80La46NUKeSrQONFEMUpw6tOCcWrdSnTq14x54N-K.UdzXY09vRh8MTC60N3FS_p_0b_7e9hQWz4VC2e6VSeg?cqp=2.t1HIWs49Zlua0bThgVnHIpZuebLj66sfMbxQTVJ8d_0j8T1a6TujNC2Ztf15ZpTDGKmKvo-IgyzBmmY5Vg0="/>
@@ -2761,118 +2763,6 @@
     <AdType>Товар приобретен на продажу</AdType>
     <Condition>Новое</Condition>
   <Vendor>Bose</Vendor>
-  <NoDocuments>Подтверждаю</NoDocuments>
-  <TNVED>8518 30 950 0</TNVED>
-  <OKPD2>26.40.42.120</OKPD2>
-  <Delivery>
-    <Option>Выключена</Option>
-  </Delivery>
-  </Ad>
-  <Ad>
-    <Id>new-08286</Id>
-    <AvitoId>8455953805</AvitoId>
-    <Category>Аудио и видео</Category>
-    <GoodsType>Наушники</GoodsType>
-    <Title>Наушники Sennheiser Momentum 5 Wireless белые</Title>
-    <Description><![CDATA[<p>Наушники Sennheiser Momentum 5 Wireless белые<br />Новый оригинальный товар, в наличии. Цена в объявлении актуальная.</p><p>Полноразмерные наушники Sennheiser Momentum 5 Wireless в белом цвете. Для тех, кто слушает музыку каждый день и не хочет часто искать зарядку.<br />• До 57 часов работы с включённым шумоподавлением<br />• 10 минут зарядки дают до 7 часов музыки<br />• Адаптивное шумоподавление, 8 микрофонов, режим прозрачности<br />• Динамики 42 мм<br />• Bluetooth 5.4, кодеки aptX Lossless, aptX Adaptive, AAC, SBC<br />• Можно слушать по USB-C и аудиокабелю<br />• Аккумулятор можно заменить самостоятельно<br />• Футляр и кабели в комплекте<br />Их ищут как «сеннхайзер моментум 5».</p><p>Почему выбирают smartphone 24:<br />• Только новая оригинальная техника с заводскими пломбами<br />• Собственный сервисный центр и гарантия 1 год<br />• Любые проверки при покупке — уверены в качестве</p><p>Самовывоз:<br />Москва, ул. Барклая, 8, ТЦ «Горбушка», 4 этаж, офис 498 (м. Багратионовская)<br />Ежедневно с 10:30 до 18:30, без перерывов и выходных.</p><p>Доставка:<br />Только по Москве: курьер в день заказа или в удобный для вас день.<br />Стоимость доставки уточните у менеджера.</p><p>По всем вопросам пишите или звоните — отвечаем ежедневно до 18:30.<br />Добавляйте объявление в избранное, чтобы не потерять нас.</p><p>Артикул: 8286</p>]]></Description>
-    <Price>37000</Price>
-    <Address>Москва, улица Барклая, дом 8, офис 498</Address>
-    <Images>
-      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f52_1.jpg"/>
-      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f52_2.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/17992_big.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/17993_big.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/17994_big.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/17995_big.jpg"/>
-    </Images>
-    <AdType>Товар приобретен на продажу</AdType>
-    <Condition>Новое</Condition>
-  <Vendor>Sennheiser</Vendor>
-  <NoDocuments>Подтверждаю</NoDocuments>
-  <TNVED>8518 30 950 0</TNVED>
-  <OKPD2>26.40.42.120</OKPD2>
-  <Delivery>
-    <Option>Выключена</Option>
-  </Delivery>
-  </Ad>
-  <Ad>
-    <Id>new-08282</Id>
-    <AvitoId>8598933483</AvitoId>
-    <Category>Аудио и видео</Category>
-    <GoodsType>Наушники</GoodsType>
-    <Title>Наушники Sennheiser Momentum 5 Wireless бронза</Title>
-    <Description><![CDATA[<p>Наушники Sennheiser Momentum 5 Wireless бронза<br />Новый оригинальный товар, в наличии. Цена в объявлении актуальная.</p><p>Полноразмерные наушники Sennheiser Momentum 5 Wireless в бронзовом цвете. Для работы, поездок и дома: тишина и долгая автономность.<br />• До 57 часов работы с включённым шумоподавлением<br />• Адаптивное шумоподавление, 8 микрофонов, режим прозрачности<br />• Динамики 42 мм<br />• Bluetooth 5.4, кодеки aptX Lossless, aptX Adaptive, AAC, SBC<br />• Можно слушать по USB-C и аудиокабелю<br />• Аккумулятор можно заменить самостоятельно<br />• Футляр и кабели в комплекте<br />• 10 минут зарядки дают до 7 часов музыки<br />Большие Sennheiser с оголовьем, пятое поколение.</p><p>Почему выбирают smartphone 24:<br />• Только новая оригинальная техника с заводскими пломбами<br />• Собственный сервисный центр и гарантия 1 год<br />• Любые проверки при покупке — уверены в качестве</p><p>Самовывоз:<br />Москва, ул. Барклая, 8, ТЦ «Горбушка», 4 этаж, офис 498 (м. Багратионовская)<br />Ежедневно с 10:30 до 18:30, без перерывов и выходных.</p><p>Доставка:<br />Только по Москве: курьер в день заказа или в удобный для вас день.<br />Стоимость доставки уточните у менеджера.</p><p>По всем вопросам пишите или звоните — отвечаем ежедневно до 18:30.<br />Добавляйте объявление в избранное, чтобы не потерять нас.</p><p>Артикул: 8282</p>]]></Description>
-    <Price>37000</Price>
-    <Address>Москва, улица Барклая, дом 8, офис 498</Address>
-    <Images>
-      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f54_1.jpg"/>
-      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f54_2.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/17978_big.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/17979_big.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/17980_big.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/17981_big.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/17982_big.jpg"/>
-    </Images>
-    <AdType>Товар приобретен на продажу</AdType>
-    <Condition>Новое</Condition>
-  <Vendor>Sennheiser</Vendor>
-  <NoDocuments>Подтверждаю</NoDocuments>
-  <TNVED>8518 30 950 0</TNVED>
-  <OKPD2>26.40.42.120</OKPD2>
-  <Delivery>
-    <Option>Выключена</Option>
-  </Delivery>
-  </Ad>
-  <Ad>
-    <Id>new-05903</Id>
-    <AvitoId>8550818450</AvitoId>
-    <Category>Аудио и видео</Category>
-    <GoodsType>Наушники</GoodsType>
-    <Title>Наушники Marshall Motif II ANC черные, новые</Title>
-    <Description><![CDATA[<p>Наушники Marshall Motif II ANC черные, новые<br />Новый оригинальный товар, в наличии. Цена в объявлении актуальная.</p><p>Беспроводные наушники-вкладыши Marshall Motif II A.N.C. в чёрном цвете. Для метро и офиса: компактный кейс и шумоподавление в фирменном стиле Marshall.<br />• Активное шумоподавление<br />• До 6 часов с шумоподавлением и до 9 часов без него<br />• До 30 часов с кейсом и шумоподавлением<br />• 15 минут зарядки дают около 1 часа музыки<br />• Беспроводная зарядка кейса<br />• Bluetooth 5.3, динамики 6 мм<br />• Защита от воды IPX5 у наушников<br />«Маршалл Мотив 2», затычки с шумодавом.</p><p>Почему выбирают smartphone 24:<br />• Только новая оригинальная техника с заводскими пломбами<br />• Собственный сервисный центр и гарантия 1 год<br />• Любые проверки при покупке — уверены в качестве</p><p>Самовывоз:<br />Москва, ул. Барклая, 8, ТЦ «Горбушка», 4 этаж, офис 498 (м. Багратионовская)<br />Ежедневно с 10:30 до 18:30, без перерывов и выходных.</p><p>Доставка:<br />Только по Москве: курьер в день заказа или в удобный для вас день.<br />Стоимость доставки уточните у менеджера.</p><p>По всем вопросам пишите или звоните — отвечаем ежедневно до 18:30.<br />Добавляйте объявление в избранное, чтобы не потерять нас.</p><p>Артикул: 5903</p>]]></Description>
-    <Price>13000</Price>
-    <Address>Москва, улица Барклая, дом 8, офис 498</Address>
-    <Images>
-      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f92_1.jpg"/>
-      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f92_2.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/7526_big.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/7527_big.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/7528_big.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/7529_big.jpg"/>
-    </Images>
-    <AdType>Товар приобретен на продажу</AdType>
-    <Condition>Новое</Condition>
-  <Vendor>marshall</Vendor>
-  <NoDocuments>Подтверждаю</NoDocuments>
-  <TNVED>8518 30 950 0</TNVED>
-  <OKPD2>26.40.42.120</OKPD2>
-  <Delivery>
-    <Option>Выключена</Option>
-  </Delivery>
-  </Ad>
-  <Ad>
-    <Id>new-08792</Id>
-    <AvitoId>8569684814</AvitoId>
-    <Category>Аудио и видео</Category>
-    <GoodsType>Наушники</GoodsType>
-    <Title>Наушники Nothing Headphone (a) черные, новые</Title>
-    <Description><![CDATA[<p>Наушники Nothing Headphone (a) черные, новые<br />Новый оригинальный товар, в наличии. Цена в объявлении актуальная.</p><p>Полноразмерные наушники Nothing Headphone (a) в чёрном цвете. Для тех, кто забывает заряжать технику: одной зарядки хватает надолго.<br />• До 135 часов работы, до 75 часов с шумоподавлением (кодек AAC)<br />• 5 минут зарядки дают до 8 часов музыки<br />• Адаптивное шумоподавление до 40 дБ и режим прозрачности<br />• Динамики 40 мм, кодеки LDAC, AAC, SBC<br />• Bluetooth 5.4, звук по USB-C и вход 3,5 мм<br />• Кнопки и колёсико вместо сенсора<br />• Вес 310 г, мешочек в комплекте<br />Наушники «Насинг» с буквой а, младшая модель.</p><p>Почему выбирают smartphone 24:<br />• Только новая оригинальная техника с заводскими пломбами<br />• Собственный сервисный центр и гарантия 1 год<br />• Любые проверки при покупке — уверены в качестве</p><p>Самовывоз:<br />Москва, ул. Барклая, 8, ТЦ «Горбушка», 4 этаж, офис 498 (м. Багратионовская)<br />Ежедневно с 10:30 до 18:30, без перерывов и выходных.</p><p>Доставка:<br />Только по Москве: курьер в день заказа или в удобный для вас день.<br />Стоимость доставки уточните у менеджера.</p><p>По всем вопросам пишите или звоните — отвечаем ежедневно до 18:30.<br />Добавляйте объявление в избранное, чтобы не потерять нас.</p><p>Артикул: 8792</p>]]></Description>
-    <Price>12500</Price>
-    <Address>Москва, улица Барклая, дом 8, офис 498</Address>
-    <Images>
-      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f42_1.jpg"/>
-      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f42_2.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/19783_big.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/19784_big.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/19785_big.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/19786_big.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/19787_big.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/19788_big.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/19789_big.jpg"/>
-    </Images>
-    <AdType>Товар приобретен на продажу</AdType>
-    <Condition>Новое</Condition>
-  <Vendor>Nothing</Vendor>
   <NoDocuments>Подтверждаю</NoDocuments>
   <TNVED>8518 30 950 0</TNVED>
   <OKPD2>26.40.42.120</OKPD2>
