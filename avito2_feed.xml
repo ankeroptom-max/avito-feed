@@ -3080,36 +3080,6 @@
   </Delivery>
   </Ad>
   <Ad>
-    <Id>114ushi</Id>
-    <AvitoId>7792774457</AvitoId>
-    <Category>Аудио и видео</Category>
-    <GoodsType>Наушники</GoodsType>
-    <Title>Наушники Sony ULT Wear черные, новые</Title>
-    <Description><![CDATA[<p>Наушники Sony ULT Wear черные, новые<br />Новый оригинальный товар, в наличии. Цена в объявлении актуальная.</p><p>Полноразмерные наушники Sony ULT Wear (WH-ULT900N) в чёрном цвете. Для тех, кому обычные наушники кажутся слабыми по низам.<br />• Режим усиленного баса ULT<br />• До 50 часов работы без шумоподавления<br />• Динамики 40 мм<br />• Bluetooth 5.2, кодеки LDAC, AAC, SBC<br />• Вес 255 г<br />• Чехол, кабель USB-C и аудиокабель в комплекте<br />• Активное шумоподавление, процессор V1<br />Их ищут как «сони улт».</p><p>Почему выбирают smartphone 24:<br />• Только новая оригинальная техника с заводскими пломбами<br />• Собственный сервисный центр и гарантия 1 год<br />• Любые проверки при покупке — уверены в качестве</p><p>Самовывоз:<br />Москва, ул. Барклая, 8, ТЦ «Горбушка», 4 этаж, офис 498 (м. Багратионовская)<br />Ежедневно с 10:30 до 18:30, без перерывов и выходных.</p><p>Доставка:<br />Только по Москве: курьер в день заказа или в удобный для вас день.<br />Стоимость доставки уточните у менеджера.</p><p>По всем вопросам пишите или звоните — отвечаем ежедневно до 18:30.<br />Добавляйте объявление в избранное, чтобы не потерять нас.</p><p>Артикул: 10357</p>]]></Description>
-    <Price>14000</Price>
-    <Address>Москва, улица Барклая, дом 8, офис 498</Address>
-    <Images>
-      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f91_1.jpg"/>
-      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f91_2.jpg"/>
-      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f91_3.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/7794_big.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/7795_big.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/7796_big.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/7797_big.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/7798_big.jpg"/>
-      <Image url="https://po4estnomu.ru/pictures/product/big/7799_big.jpg"/>
-    </Images>
-    <AdType>Товар приобретен на продажу</AdType>
-    <Condition>Новое</Condition>
-  <Vendor>Sony</Vendor>
-  <NoDocuments>Подтверждаю</NoDocuments>
-  <TNVED>8518 30 950 0</TNVED>
-  <OKPD2>26.40.42.120</OKPD2>
-  <Delivery>
-    <Option>Выключена</Option>
-  </Delivery>
-  </Ad>
-  <Ad>
     <Id>116ushi</Id>
     <AvitoId>7792714667</AvitoId>
     <Category>Аудио и видео</Category>
@@ -3218,6 +3188,7 @@
   </Ad>
   <Ad>
     <Id>new-11031</Id>
+    <AvitoId>8648816646</AvitoId>
     <Category>Товары для компьютера</Category>
     <GoodsType>Флешки и карты памяти</GoodsType>
     <GoodsSubType>Карты памяти</GoodsSubType>
