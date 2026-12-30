@@ -151,35 +151,6 @@
   </Delivery>
   </Ad>
   <Ad>
-    <Id>new-10359</Id>
-    <AvitoId>8304738531</AvitoId>
-    <Category>Аудио и видео</Category>
-    <GoodsType>Наушники</GoodsType>
-    <Title>Наушники Sony WH-1000XM5 белые</Title>
-    <Description><![CDATA[<p><strong>💵 ОПЛАТА ТОЛЬКО НАЛИЧНЫМИ.</strong></p><p><strong>📍 САМОВЫВОЗ В МОСКВЕ</strong></p><p>Новый оригинальный товар в заводской упаковке, в наличии. Цена актуальна, гарантия 12 месяцев. Доставка курьером с оплатой наличными при получении или самовывоз в Москве.</p><p>Есть вопросы по товару, комплектации или наличию? Напишите в чат, ответим в течение нескольких минут.</p><p><strong>✔ Только оригинальные товары.</strong> Новые, в заводской упаковке, цена актуальная.</p><p><strong>✔ Гарантия 12 месяцев</strong> на всю технику.</p><p><strong>🚚 Доставка курьером.</strong><br />Оплата наличными курьеру при получении.</p><p><strong>САМОВЫВОЗ</strong><br /><strong>📍 Москва, ул. Барклая, 8, 4 этаж, офис 498 (метро Багратионовская).</strong><br />Напишите нам заранее, и мы подготовим заказ к вашему приезду.</p><p>Магазин «По честному»: оригинальная техника, честные цены и понятные условия. Пишите, ответим быстро и поможем с выбором.</p>]]></Description>
-    <Price>20090</Price>
-    <Address>Москва, улица Барклая, дом 8, офис 498</Address>
-    <Images>
-    <Image url="https://po4estnomu.ru/pictures/product/big/7725_big.jpg"/>
-    <Image url="https://po4estnomu.ru/pictures/product/big/7726_big.jpg"/>
-    <Image url="https://po4estnomu.ru/pictures/product/big/7727_big.jpg"/>
-    <Image url="https://po4estnomu.ru/pictures/product/big/7728_big.jpg"/>
-    <Image url="https://po4estnomu.ru/pictures/product/big/7729_big.jpg"/>
-    <Image url="https://po4estnomu.ru/pictures/product/big/7730_big.jpg"/>
-    </Images>
-    <AdType>Товар приобретен на продажу</AdType>
-    <Condition>Новое</Condition>
-  <Vendor>Sony</Vendor>
-  <ContactPhone>+79268850783</ContactPhone>
-  <ManagerName>Алексей</ManagerName>
-  <NoDocuments>Подтверждаю</NoDocuments>
-  <TNVED>8518 30 950 0</TNVED>
-  <OKPD2>26.40.42.120</OKPD2>
-  <Delivery>
-    <Option>Выключена</Option>
-  </Delivery>
-  </Ad>
-  <Ad>
     <Id>new-07133</Id>
     <AvitoId>8386477788</AvitoId>
     <Category>Аудио и видео</Category>
@@ -1007,33 +978,6 @@
     <AdType>Товар приобретен на продажу</AdType>
     <Condition>Новое</Condition>
   <Vendor>Bowers &amp; Wilkins</Vendor>
-  <ContactPhone>+79268850783</ContactPhone>
-  <ManagerName>Алексей</ManagerName>
-  <NoDocuments>Подтверждаю</NoDocuments>
-  <TNVED>8518 30 950 0</TNVED>
-  <OKPD2>26.40.42.120</OKPD2>
-  <Delivery>
-    <Option>Выключена</Option>
-  </Delivery>
-  </Ad>
-  <Ad>
-    <Id>new-06891</Id>
-    <AvitoId>8345209119</AvitoId>
-    <Category>Аудио и видео</Category>
-    <GoodsType>Наушники</GoodsType>
-    <Title>Наушники Sennheiser Momentum 4 черные</Title>
-    <Description><![CDATA[<p><strong>💵 ОПЛАТА ТОЛЬКО НАЛИЧНЫМИ.</strong></p><p><strong>📍 САМОВЫВОЗ В МОСКВЕ</strong></p><p>Новый оригинальный товар в заводской упаковке, в наличии. Цена актуальна, гарантия 12 месяцев. Доставка курьером с оплатой наличными при получении или самовывоз в Москве.</p><p>Есть вопросы по товару, комплектации или наличию? Напишите в чат, ответим в течение нескольких минут.</p><p><strong>✔ Только оригинальные товары.</strong> Новые, в заводской упаковке, цена актуальная.</p><p><strong>✔ Гарантия 12 месяцев</strong> на всю технику.</p><p><strong>🚚 Доставка курьером.</strong><br />Оплата наличными курьеру при получении.</p><p><strong>САМОВЫВОЗ</strong><br /><strong>📍 Москва, ул. Барклая, 8, 4 этаж, офис 498 (метро Багратионовская).</strong><br />Напишите нам заранее, и мы подготовим заказ к вашему приезду.</p><p>Магазин «По честному»: оригинальная техника, честные цены и понятные условия. Пишите, ответим быстро и поможем с выбором.</p>]]></Description>
-    <Price>19790</Price>
-    <Address>Москва, улица Барклая, дом 8, офис 498</Address>
-    <Images>
-    <Image url="https://po4estnomu.ru/pictures/product/big/12820_big.jpg"/>
-    <Image url="https://po4estnomu.ru/pictures/product/big/12821_big.jpg"/>
-    <Image url="https://po4estnomu.ru/pictures/product/big/12822_big.jpg"/>
-    <Image url="https://po4estnomu.ru/pictures/product/big/12823_big.jpg"/>
-    </Images>
-    <AdType>Товар приобретен на продажу</AdType>
-    <Condition>Новое</Condition>
-  <Vendor>Sennheiser</Vendor>
   <ContactPhone>+79268850783</ContactPhone>
   <ManagerName>Алексей</ManagerName>
   <NoDocuments>Подтверждаю</NoDocuments>
@@ -2330,6 +2274,35 @@
     <AdType>Товар приобретен на продажу</AdType>
     <Condition>Новое</Condition>
   <Vendor>Sony</Vendor>
+  <ContactPhone>+79268850783</ContactPhone>
+  <ManagerName>Алексей</ManagerName>
+  <NoDocuments>Подтверждаю</NoDocuments>
+  <TNVED>8518 30 950 0</TNVED>
+  <OKPD2>26.40.42.120</OKPD2>
+  <Delivery>
+    <Option>Выключена</Option>
+  </Delivery>
+  </Ad>
+  <Ad>
+    <Id>new-07935</Id>
+    <AvitoId>8326636020</AvitoId>
+    <Category>Аудио и видео</Category>
+    <GoodsType>Наушники</GoodsType>
+    <Title>Sennheiser Momentum True Wireless 4 Graphite Black</Title>
+    <Description><![CDATA[<p><strong>💵 ОПЛАТА ТОЛЬКО НАЛИЧНЫМИ.</strong></p><p><strong>📍 САМОВЫВОЗ В МОСКВЕ</strong></p><p>Новый оригинальный товар в заводской упаковке, в наличии. Цена актуальна, гарантия 12 месяцев. Доставка курьером с оплатой наличными при получении или самовывоз в Москве.</p><p>Есть вопросы по товару, комплектации или наличию? Напишите в чат, ответим в течение нескольких минут.</p><p><strong>✔ Только оригинальные товары.</strong> Новые, в заводской упаковке, цена актуальная.</p><p><strong>✔ Гарантия 12 месяцев</strong> на всю технику.</p><p><strong>🚚 Доставка курьером.</strong><br />Оплата наличными курьеру при получении.</p><p><strong>САМОВЫВОЗ</strong><br /><strong>📍 Москва, ул. Барклая, 8, 4 этаж, офис 498 (метро Багратионовская).</strong><br />Напишите нам заранее, и мы подготовим заказ к вашему приезду.</p><p>Магазин «По честному»: оригинальная техника, честные цены и понятные условия. Пишите, ответим быстро и поможем с выбором.</p>]]></Description>
+    <Price>18990</Price>
+    <Address>Москва, улица Барклая, дом 8, офис 498</Address>
+    <Images>
+    <Image url="https://po4estnomu.ru/pictures/product/big/17187_big.jpg"/>
+    <Image url="https://po4estnomu.ru/pictures/product/big/17188_big.jpg"/>
+    <Image url="https://po4estnomu.ru/pictures/product/big/17189_big.jpg"/>
+    <Image url="https://po4estnomu.ru/pictures/product/big/17190_big.jpg"/>
+    <Image url="https://po4estnomu.ru/pictures/product/big/17191_big.jpg"/>
+    <Image url="https://po4estnomu.ru/pictures/product/big/17192_big.jpg"/>
+    </Images>
+    <AdType>Товар приобретен на продажу</AdType>
+    <Condition>Новое</Condition>
+  <Vendor>Sennheiser</Vendor>
   <ContactPhone>+79268850783</ContactPhone>
   <ManagerName>Алексей</ManagerName>
   <NoDocuments>Подтверждаю</NoDocuments>
