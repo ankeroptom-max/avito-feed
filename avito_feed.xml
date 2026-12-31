@@ -1273,6 +1273,34 @@
   </Delivery>
   </Ad>
   <Ad>
+    <Id>new-06892</Id>
+    <AvitoId>8374053232</AvitoId>
+    <Category>Аудио и видео</Category>
+    <GoodsType>Наушники</GoodsType>
+    <Title>Наушники Sennheiser Momentum 4 графитовые</Title>
+    <Description><![CDATA[<p><strong>💵 ОПЛАТА ТОЛЬКО НАЛИЧНЫМИ.</strong></p><p><strong>📍 САМОВЫВОЗ В МОСКВЕ</strong></p><p>Новый оригинальный товар в заводской упаковке, в наличии. Цена актуальна, гарантия 12 месяцев. Доставка курьером с оплатой наличными при получении или самовывоз в Москве.</p><p>Есть вопросы по товару, комплектации или наличию? Напишите в чат, ответим в течение нескольких минут.</p><p><strong>✔ Только оригинальные товары.</strong> Новые, в заводской упаковке, цена актуальная.</p><p><strong>✔ Гарантия 12 месяцев</strong> на всю технику.</p><p><strong>🚚 Доставка курьером.</strong><br />Оплата наличными курьеру при получении.</p><p><strong>САМОВЫВОЗ</strong><br /><strong>📍 Москва, ул. Барклая, 8, 4 этаж, офис 498 (метро Багратионовская).</strong><br />Напишите нам заранее, и мы подготовим заказ к вашему приезду.</p><p>Магазин «По честному»: оригинальная техника, честные цены и понятные условия. Пишите, ответим быстро и поможем с выбором.</p>]]></Description>
+    <Price>19790</Price>
+    <Address>Москва, улица Барклая, дом 8, офис 498</Address>
+    <Images>
+    <Image url="https://po4estnomu.ru/pictures/product/big/12825_big.jpg"/>
+    <Image url="https://po4estnomu.ru/pictures/product/big/12826_big.jpg"/>
+    <Image url="https://po4estnomu.ru/pictures/product/big/12827_big.jpg"/>
+    <Image url="https://po4estnomu.ru/pictures/product/big/12828_big.jpg"/>
+    <Image url="https://po4estnomu.ru/pictures/product/big/12829_big.jpg"/>
+    </Images>
+    <AdType>Товар приобретен на продажу</AdType>
+    <Condition>Новое</Condition>
+  <Vendor>Sennheiser</Vendor>
+  <ContactPhone>+79268850783</ContactPhone>
+  <ManagerName>Алексей</ManagerName>
+  <NoDocuments>Подтверждаю</NoDocuments>
+  <TNVED>8518 30 950 0</TNVED>
+  <OKPD2>26.40.42.120</OKPD2>
+  <Delivery>
+    <Option>Выключена</Option>
+  </Delivery>
+  </Ad>
+  <Ad>
     <Id>new-10604</Id>
     <AvitoId>8232087789</AvitoId>
     <Category>Аудио и видео</Category>
@@ -6294,6 +6322,29 @@
   <NoDocuments>Подтверждаю</NoDocuments>
   <TNVED>8518 30 950 0</TNVED>
   <OKPD2>26.40.42.120</OKPD2>
+  <Delivery>
+    <Option>Выключена</Option>
+  </Delivery>
+  </Ad>
+  <Ad>
+    <Id>new-11075</Id>
+    <Category>Товары для компьютера</Category>
+    <GoodsType>Флешки и карты памяти</GoodsType>
+    <GoodsSubType>Карты памяти</GoodsSubType>
+    <Title>Карта памяти SanDisk High Endurance 128GB</Title>
+    <Description><![CDATA[<p><strong>💵 ОПЛАТА ТОЛЬКО НАЛИЧНЫМИ.</strong></p><p><strong>📍 САМОВЫВОЗ В МОСКВЕ</strong></p><p>Новый оригинальный товар в заводской упаковке, в наличии. Цена актуальна, гарантия 12 месяцев. Доставка курьером с оплатой наличными при получении или самовывоз в Москве.</p><p>Есть вопросы по товару, комплектации или наличию? Напишите в чат, ответим в течение нескольких минут.</p><p><strong>✔ Только оригинальные товары.</strong> Новые, в заводской упаковке, цена актуальная.</p><p><strong>✔ Гарантия 12 месяцев</strong> на всю технику.</p><p><strong>🚚 Доставка курьером.</strong><br />Оплата наличными курьеру при получении.</p><p><strong>САМОВЫВОЗ</strong><br /><strong>📍 Москва, ул. Барклая, 8, 4 этаж, офис 498 (метро Багратионовская).</strong><br />Напишите нам заранее, и мы подготовим заказ к вашему приезду.</p><p>Магазин «По честному»: оригинальная техника, честные цены и понятные условия. Пишите, ответим быстро и поможем с выбором.</p>]]></Description>
+    <Price>6200</Price>
+    <Address>Москва, улица Барклая, дом 8, офис 498</Address>
+    <Images>
+    <Image url="https://po4estnomu.ru/pictures/product/big/19965_big.jpg"/>
+    <Image url="https://po4estnomu.ru/pictures/product/big/19966_big.jpg"/>
+    </Images>
+    <AdType>Товар приобретен на продажу</AdType>
+    <Condition>Новое</Condition>
+  <Vendor>SanDisk</Vendor>
+  <ContactPhone>+79268850783</ContactPhone>
+  <ManagerName>Алексей</ManagerName>
+  <NoDocuments>Подтверждаю</NoDocuments>
   <Delivery>
     <Option>Выключена</Option>
   </Delivery>
