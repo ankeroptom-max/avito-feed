@@ -2515,13 +2515,16 @@
     <Price>13500</Price>
     <Address>Москва, улица Барклая, дом 8, офис 498</Address>
     <Images>
-    <Image url="https://po4estnomu.ru/pictures/product/big/17672_big.jpg"/>
-    <Image url="https://po4estnomu.ru/pictures/product/big/17673_big.jpg"/>
-    <Image url="https://po4estnomu.ru/pictures/product/big/17674_big.jpg"/>
-    <Image url="https://po4estnomu.ru/pictures/product/big/17675_big.jpg"/>
-    <Image url="https://po4estnomu.ru/pictures/product/big/17676_big.jpg"/>
-    <Image url="https://po4estnomu.ru/pictures/product/big/17677_big.jpg"/>
-    <Image url="https://po4estnomu.ru/pictures/product/big/17678_big.jpg"/>
+      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f143_1.jpg"/>
+      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f143_2.jpg"/>
+      <Image url="https://raw.githubusercontent.com/ankeroptom-max/avito-feed/main/photos2/f143_3.jpg"/>
+      <Image url="https://po4estnomu.ru/pictures/product/big/17672_big.jpg"/>
+      <Image url="https://po4estnomu.ru/pictures/product/big/17673_big.jpg"/>
+      <Image url="https://po4estnomu.ru/pictures/product/big/17674_big.jpg"/>
+      <Image url="https://po4estnomu.ru/pictures/product/big/17675_big.jpg"/>
+      <Image url="https://po4estnomu.ru/pictures/product/big/17676_big.jpg"/>
+      <Image url="https://po4estnomu.ru/pictures/product/big/17677_big.jpg"/>
+      <Image url="https://po4estnomu.ru/pictures/product/big/17678_big.jpg"/>
     </Images>
     <AdType>Товар приобретен на продажу</AdType>
     <Condition>Новое</Condition>
